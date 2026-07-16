@@ -1,7 +1,14 @@
 # Fase 2 – Análisis, Simplificaciones y Arquitectura Propuesta
 
-**Estado:** Pendiente de aprobación
+**Estado:** ✅ Aprobada (2026-07-16)
 **Basado en:** `docs/ESPECIFICACION-FUNCIONAL.md` v1.0
+
+**Decisiones del administrador:**
+
+1. El panel vive en un **repositorio nuevo separado** (no en `/admin` de este repo). Este repo conserva el sitio público.
+2. Redes del MVP: **Instagram, Facebook y TikTok** (TikTok requiere aprobación de app en su portal de desarrolladores; la arquitectura lo incluye desde el día 1).
+3. **Aprobados los 7 recortes** de la sección 2.
+4. Email de notificaciones: **Resend**.
 
 ---
 
